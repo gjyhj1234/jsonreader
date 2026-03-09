@@ -1,0 +1,22 @@
+## .NET build artifacts
+bin/
+obj/
+
+## NuGet packages (should be restored from nuget.org)
+*.nupkg
+*.nuspec
+
+## User-specific VS files
+*.user
+*.suo
+.vs/
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## OS files
+.DS_Store
+Thumbs.db
